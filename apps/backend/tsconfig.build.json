@@ -4,10 +4,5 @@
   "compilerOptions": {
     "declarationMap": false,
     "sourceMap": false,
-  },
-  "references": [
-    {
-      "path": "../../packages/core/tsconfig.build.json"
-    }
-  ]
+  }
 }

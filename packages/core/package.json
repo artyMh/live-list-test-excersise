@@ -14,13 +14,15 @@
     "./dist"
   ],
   "exports": {
-    ".": "./dist/index.js",
-    "./*": "./dist/*.js"
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
   },
   "scripts": {
     "prebuild": "pnpm run clean",
-    "build": "tsc --build tsconfig.build.json --verbose",
-    "start:dev": "tsc -b tsconfig.build.json -watch",
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "tsc -p tsconfig.build.json -watch",
     "clean": "tsc --build tsconfig.build.json --clean",
     "postclean": "rimraf dist"
   },
