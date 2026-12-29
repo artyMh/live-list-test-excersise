@@ -1,8 +1,8 @@
 ## Requirements
 
 To build & run this codebase you will need:
-- NodeJS v22+
-- pnpm v10+
+- NodeJS v24
+- - pnpm v12
 
 ## Start
 
@@ -14,8 +14,12 @@ Go to root directory and run `docker compose up`
 
 - Create `.env` configuration files for `backend` and `frontend` from `.env.example` inside each apps
 - Install dependencies `pnpm i`
-- Run backend `pnpm run start:backend`
-- Run frontend `pnpm run start:frontend`
+- Backend
+  - build `pnpm run build:backend`
+  - run `pnpm run start:backend`
+- Frontend
+  - build `pnpm run build:frontend`
+  - run `pnpm run start:frontend`
 
 Default url for frontend is http://localhost:3000
 Default url for backend is http://localhost:4000

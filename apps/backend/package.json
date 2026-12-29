@@ -12,7 +12,7 @@
   "type": "module",
   "scripts": {
     "start": "node dist/index.mjs",
-    "start:dev": "tsx watch ./src/index.mts",
+    "start:dev": "tsx watch ./src/index.ts",
     "lint": "eslint \"src/**/*.ts\" --max-warnings 5 --report-unused-disable-directives",
     "lint:fix": "eslint . --ext ts,tsx --fix",
     "prebuild": "pnpm run clean",
@@ -21,10 +21,10 @@
     "postclean": "rimraf dist"
   },
   "engines": {
-    "node": ">=22.0.0",
-    "pnpm": "10.15.0"
+    "node": "24.24.0",
+    "pnpm": "12.31.0"
   },
-  "packageManager": "pnpm@10.15.0",
+  "packageManager": "pnpm@12.31.0",
   "dependencies": {
     "@app/core": "workspace:*",
     "@app/eslint-config": "workspace:*",
