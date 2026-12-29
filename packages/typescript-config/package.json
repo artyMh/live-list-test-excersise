@@ -1,0 +1,25 @@
+{
+  "name": "@app/typescript-config",
+  "version": "1.0.0",
+  "description": "TypeScript configs for monorepo",
+  "type": "module",
+  "exports": {
+    "./base": {
+      "default": "./tsconfig.base.json"
+    }
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": "24.24.0",
+    "pnpm": "12.31.0"
+  },
+  "packageManager": "pnpm@12.31.0",
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}

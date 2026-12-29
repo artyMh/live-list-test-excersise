@@ -1,5 +1,5 @@
 {
-  "extends": "../../tsconfig.base.json",
+  "extends": "@app/typescript-config/base",
   "exclude": ["**/*.test.*", "**/__tests__/*", "**/__mocks__/*"],
   "compilerOptions": {
     "outDir": "./dist",

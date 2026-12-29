@@ -11,9 +11,6 @@
   },
   "scripts": {
     "preinstall": "npx only-allow pnpm",
-    "clean": "tsc --build --clean",
-    "postclean": "pnpm run -r clean",
-    "build": "tsc --build",
     "build:frontend": "pnpm run --filter \"@app/frontend\" build",
     "build:backend": "pnpm run --filter \"@app/backend\" build",
     "start:frontend": "pnpm run --filter \"@app/frontend\" start:dev",
@@ -27,8 +24,5 @@
     "node": "24.24.0",
     "pnpm": "12.31.0"
   },
-  "packageManager": "pnpm@12.31.0",
-  "devDependencies": {
-    "typescript": "^5.7.3"
-  }
+  "packageManager": "pnpm@12.31.0"
 }
