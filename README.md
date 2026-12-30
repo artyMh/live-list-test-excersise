@@ -6,9 +6,25 @@ To build & run this codebase you will need:
 
 ## Start
 
-### Docker compose
+## Docker
+
+### Compose
 
 Go to root directory and run `docker compose up`
+
+### Without compose
+
+Frontend:
+```bash
+cd apps/frontend
+docker build -t frontend -f Dockerfile ../..
+```
+
+Backend:
+```bash
+cd apps/backend
+docker build -t backend -f Dockerfile ../..
+```
 
 ### Start dev locally
 
